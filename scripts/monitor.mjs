@@ -1,6 +1,3 @@
-// Bypass self-signed or invalid cert chains on Indian educational portals
-process.env.NODE_TLS_REJECT_UNAUTHORIZED = "0";
-
 import fs from "node:fs/promises";
 import crypto from "node:crypto";
 
