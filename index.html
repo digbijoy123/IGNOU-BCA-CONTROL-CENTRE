@@ -437,14 +437,14 @@ table{width:100%;border-collapse:collapse;background:#fff;border:2px solid #111}
 
 <div class="section-title" id="assignments">📝 ASSIGNMENT CONTROL — PERSONAL DATA ONLY</div>
 <section class="panel">
-<div class="note warning"><b>JULY 2026 SESSION — DEADLINE: 31 OCTOBER 2026</b><br><span id="daysLeft"></span></div>
+<div class="note info"><b>ASSIGNMENT STATUS</b><br><span id="daysLeft"></span></div>
 <div class="bar"><span id="deadlineBar"></span></div>
 </section>
 <div id="courseGrid" class="grid"></div>
 
 <div class="section-title" id="tee">📝 DECEMBER 2026 TEE</div>
 <section class="grid">
-<div class="panel"><h2>TEE Form</h2><div class="note warning"><b>30 SEPTEMBER 2026</b><br>Verify eligibility in the official exam portal before payment.</div><a class="item" target="_blank" href="https://exam.ignou.ac.in/">Open Official Exam Portal</a><div class="muted">Use the official portal for the live form status. This dashboard does not claim authenticated account access.</div></div>
+<div class="panel"><h2>TEE Form</h2><div class="note info"><b>CHECK THE CURRENT FORM WINDOW</b><br>Verify eligibility, dates, and fee in the official exam portal before payment.</div><a class="item" target="_blank" href="https://exam.ignou.ac.in/">Open Official Exam Portal</a><div class="muted">Use the official portal for the live form status. This dashboard does not claim authenticated account access.</div></div>
 <div class="panel"><h2>Grade Card</h2><a class="item" target="_blank" href="https://gradecard.ignou.ac.in/">Open Grade Card</a><a class="item" target="_blank" href="https://www.ignou.ac.in/pages/7">Open Results</a></div>
 </section>
 
@@ -478,7 +478,13 @@ const relevantNotifications=[
 function renderNotifications(){
   const el=document.getElementById("notificationList");
   if(!el)return;
-  el.innerHTML=relevantNotifications.map(n=>`
+  const today=new Date(); today.setHours(0,0,0,0);
+  const currentNotifications=relevantNotifications.filter(n=>{
+    if(n.tag==="SAFETY")return true;
+    const d=new Date(n.date);
+    return !Number.isNaN(d.getTime()) && d>=today;
+  });
+  el.innerHTML=currentNotifications.map(n=>`
     <article class="notification">
       <div class="notice-meta"><b>${esc(n.title)}</b><span class="status todo">${esc(n.tag)}</span></div>
       <div class="muted">${esc(n.date)}</div>
@@ -586,18 +592,15 @@ function updateUrgent(){
 function updateDeadline(){
   const daysLeftEl=document.getElementById("daysLeft");
   const deadlineBarEl=document.getElementById("deadlineBar");
-  const now=new Date(),due=new Date("2026-10-31T23:59:59+05:30"),start=new Date("2026-07-01T00:00:00+05:30");
-  const days=Math.max(0,Math.ceil((due-now)/86400000));
-  if(daysLeftEl)daysLeftEl.textContent=days+" days remaining";
-  const pct=Math.max(0,Math.min(100,100-((now-start)/(due-start))*100));
-  if(deadlineBarEl)deadlineBarEl.style.width=pct+"%";
+  const due=new Date("2026-10-31T23:59:59+05:30");
+  const now=new Date();
+  if(daysLeftEl)daysLeftEl.textContent=now>due
+    ?"Check the official IGNOU assignment page for the current session deadline."
+    :Math.ceil((due-now)/86400000)+" days remaining · verify the current session deadline";
+  if(deadlineBarEl)deadlineBarEl.style.width=now>due?"0%":"100%";
 }
 
-const upcomingDeadlines=[
-  {id:"tee-form",title:"December 2026 TEE exam form",date:"2026-09-30T23:59:59+05:30",label:"30 September 2026",note:"Without late fees",url:"https://exam.ignou.ac.in/"},
-  {id:"practical-fee",title:"Project / Internship / Practical fee submission",date:"2026-11-30T23:59:59+05:30",label:"30 November 2026",note:"Only if applicable to your registered course(s)",url:"https://www.ignou.ac.in/announcements/0?nav=6"},
-  {id:"assignments",title:"Semester 1 July 2026 assignments",date:"2026-10-31T23:59:59+05:30",label:"31 October 2026",note:"Verify each current assignment PDF before submission",url:"https://www.ignou.ac.in/pages/43"}
-];
+const upcomingDeadlines=[]; // Current official deadlines are added only when detected from monitored notices.
 
 function indiaTodayKey(){
   return new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Kolkata",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
@@ -648,18 +651,7 @@ let todoDone=JSON.parse(localStorage.getItem(TODO_KEY)||"{}");
 let monitorData=null;
 function dynamicMonitorTasks(){
   const items = [];
-  // Dynamic exam form task
-  const formStatus = localStorage.getItem("ignou_exam_form_status") || "pending";
-  if (formStatus !== "submitted" && !todoDone.dyn_exam_form) {
-    items.push({
-      id: "dyn_exam_form",
-      priority: 0,
-      title: "Submit December 2026 TEE Exam Form (₹1,100)",
-      meta: "FEE DEADLINE 31 OCT · NO LATE FEE",
-      url: "https://exam.ignou.ac.in/"
-    });
-  }
-
+  // Practical tracking remains optional and personal; no official schedule is inferred.
   // Dynamic practical attendance compliance task
   let attendedCount = 0;
   for (let i = 1; i <= 10; i++) {
@@ -704,12 +696,9 @@ function setTodoDone(id,done){
 function currentTodoItems(){
   const now=new Date();
   const items=[];
-  const teeDue=new Date("2026-09-30T23:59:59+05:30");
-  if(now<=teeDue && !todoDone.tee_form) items.push({id:"tee_form",priority:0,title:"Submit December 2026 TEE exam form",meta:"DUE 30 SEP 2026",url:"https://exam.ignou.ac.in/"});
   courses.forEach(([code,name])=>{
-    if(!state(code+"_submitted").checked && !todoDone["assignment_"+code]) items.push({id:"assignment_"+code,priority:1,title:"Submit "+code+" assignment",meta:name+" · DUE 31 OCT 2026",url:"#assignments"});
+    if(!state(code+"_submitted").checked && !todoDone["assignment_"+code]) items.push({id:"assignment_"+code,priority:1,title:"Submit "+code+" assignment",meta:name+" · verify the current session deadline on IGNOU",url:"#assignments"});
   });
-  if(!todoDone.practical_check) items.push({id:"practical_check",priority:2,title:"Check Project / Internship / Practical fee",meta:"IF APPLICABLE · DUE 30 NOV 2026",url:"https://www.ignou.ac.in/announcements/0?nav=6"});
   return [...dynamicMonitorTasks(),...items].sort((a,b)=>a.priority-b.priority).slice(0,8);
 }
 function renderTodo(){
