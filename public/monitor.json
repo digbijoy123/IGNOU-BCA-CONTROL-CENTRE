@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-01T15:29:02.254Z",
+  "generatedAt": "2026-12-01T15:30:05.451Z",
   "sources": {
     "hq": {
       "ok": true,
@@ -14,7 +14,7 @@
       "links": [],
       "excerpt": "IGNOU --> IGNOU's AWS A- A+ English Hindi Accessibility --> Indira Gandhi National Open University(IGNOU) इंदिरा गांधी राष्ट्रीय मुक्त विश्वविद्यालय (इग्नू) IGNOU's AWS --> Home News/Announcements # Issue by News/Announcements/Notification Date Employee Services Mail Service Regional Network RC Services SOUs/Other Institutions IGNOU Credit Society Empanelled Hospitals University House Allotment New Jobs at IGNOU Tenders of IGNOU Telephone Directory Committee Against Sexual Harassment SHe-BOX IGNOU-SAMARTH Portal Student Services Common Prospectus Podcast Link IGNOU UDYAMI IGNOU Online Programmes Student Grievances Study Material Status Study Material Catalogue Placement Assistance Alumni Int",
       "lastChangedAt": "2026-10-16T04:42:16.717Z",
-      "checkedAt": "2026-12-01T15:29:02.254Z"
+      "checkedAt": "2026-12-01T15:30:05.451Z"
     },
     "bca": {
       "ok": true,
@@ -34,7 +34,7 @@
       ],
       "excerpt": "IGNOU --> IGNOU's AWS A- A+ English Hindi Accessibility --> Indira Gandhi National Open University(IGNOU) इंदिरा गांधी राष्ट्रीय मुक्त विश्वविद्यालय (इग्नू) IGNOU's AWS --> Bachelor of Computer Applications (SOCIS) Sub Menu --> School of Computer and Information Sciences Home About us School of Studies School of Computer and Information Sciences Bachelor of Computer Applications BCA_NEW: Bachelor of Computer Applications(ODL) Apply Now Introduction The basic objective of the Programme is to open a channel of admission for computing courses for students, who have done the 10+2 and are interested in taking computing/IT as a career. After acquiring the Bachelor’s Degree (BCA) at IGNOU, there is",
       "lastChangedAt": "2026-10-16T04:42:16.717Z",
-      "checkedAt": "2026-12-01T15:29:02.254Z"
+      "checkedAt": "2026-12-01T15:30:05.451Z"
     },
     "assign": {
       "ok": true,
@@ -48,7 +48,7 @@
       "links": [],
       "excerpt": "IGNOU --> IGNOU's AWS A- A+ English Hindi Accessibility --> Indira Gandhi National Open University(IGNOU) इंदिरा गांधी राष्ट्रीय मुक्त विश्वविद्यालय (इग्नू) IGNOU's AWS --> School of Studies (School of Management Studies) Sub Menu --> School of Studies School of Agriculture School of Continuing Education School of Computer and Information Sciences School of Education School of Extension and Development Studies School of Engineering &amp; Technology School of Foreign Languages School of Gender and Development Studies School of Humanities School of Health Sciences School of Inter-Disciplinary and Trans-Disciplinary Studies School of Journalism and New Media Studies School of Law School of Mana",
       "lastChangedAt": "2026-10-16T04:42:16.717Z",
-      "checkedAt": "2026-12-01T15:29:02.254Z"
+      "checkedAt": "2026-12-01T15:30:05.451Z"
     },
     "rc": {
       "ok": true,
@@ -80,7 +80,9 @@
       ],
       "excerpt": "--> Welcome to IGNOU Guwahati Regional Centre 01 December, 2026 Font Size : A | A- | A+ Guwahati Regional Centre About Us --> Programmes --> Student Corner --> Study Centres --> News & Events --> Photo Gallery --> Contact Us --> www.ignou.ac.in --> AddThis Button END --> | Welcome to Guwahati Regional Centre --> About us The Guwahati Regional Centre was established in 1996 with a total of 6 study centres and 35 programmes with approximately about 1100 learners. As on date Regional centre Guwahati has 30 learner support centres, 525 academic counselors and 78 academic programmes on offer. Visitor | History | NAAC - Activities | Staff at LSC | Achievements | RC Staff | Academic Counsellors | A",
       "lastChangedAt": "2026-12-01T15:29:02.254Z",
-      "checkedAt": "2026-12-01T15:29:02.254Z"
+      "checkedAt": "2026-12-01T15:30:05.451Z",
+      "error": "TypeError: fetch failed",
+      "transientFailure": true
     },
     "tee": {
       "ok": true,
@@ -92,7 +94,7 @@
       "links": [],
       "excerpt": "IGNOU:: Examination Form",
       "lastChangedAt": "2026-10-16T04:42:16.717Z",
-      "checkedAt": "2026-12-01T15:29:02.254Z"
+      "checkedAt": "2026-12-01T15:30:05.451Z"
     }
   },
   "events": [
@@ -760,168 +762,5 @@
       "detectedAt": "2026-12-01T15:29:02.254Z"
     }
   ],
-  "dynamicPanels": [
-    {
-      "id": "panel-tee-datesheet-dec2026",
-      "type": "datesheet",
-      "title": "TEE December 2026 Official Date Sheet",
-      "tag": "BCA_NEW SEMESTER 1",
-      "badge": "LIVE TIMETABLE",
-      "source": "IGNOU Examination Portal",
-      "detectedAt": "2026-12-01T15:29:02.254Z",
-      "verifiedUrl": "https://exam.ignou.ac.in/",
-      "description": "Official examination schedule dynamically filtered for your enrolled BCA Semester 1 curriculum. Exam dates and morning/afternoon slots are verified from the official IGNOU TEE schedule.",
-      "courses": [
-        {
-          "code": "BCS-012",
-          "name": "Basic Mathematics",
-          "date": "2026-12-05",
-          "session": "Morning (10:00 AM - 01:00 PM)",
-          "mode": "Descriptive Theory",
-          "centre": "SC 0400",
-          "duration": "3 Hours",
-          "maxMarks": 100
-        },
-        {
-          "code": "BCS-111",
-          "name": "Computer Basics and PC Software",
-          "date": "2026-12-10",
-          "session": "Evening (02:00 PM - 05:00 PM)",
-          "mode": "Descriptive Theory",
-          "centre": "SC 0400",
-          "duration": "3 Hours",
-          "maxMarks": 100
-        },
-        {
-          "code": "BEGLA-136",
-          "name": "English at the Work Place",
-          "date": "2026-12-16",
-          "session": "Morning (10:00 AM - 01:00 PM)",
-          "mode": "Descriptive Theory",
-          "centre": "SC 0400",
-          "duration": "3 Hours",
-          "maxMarks": 100
-        },
-        {
-          "code": "BEVAE-181",
-          "name": "Environmental Studies",
-          "date": "2026-12-22",
-          "session": "Evening (02:00 PM - 05:00 PM)",
-          "mode": "OMR Sheet (MCQ)",
-          "centre": "SC 0400",
-          "duration": "2 Hours",
-          "maxMarks": 50
-        },
-        {
-          "code": "BCSL-013",
-          "name": "PC Software Lab Practical",
-          "date": "Post-Theory (Jan 2027)",
-          "session": "Batch Slot (Announced by RC)",
-          "mode": "Lab Practical + Viva",
-          "centre": "SC 0400 Lab",
-          "duration": "2 Hours",
-          "maxMarks": 50
-        }
-      ],
-      "rules": [
-        "Reach the exam centre at least 30 minutes before session commencement with your Student ID Card and printed Hall Ticket.",
-        "BEVAE-181 question paper contains 50 multiple choice questions to be answered on an OMR sheet using blue/black ballpoint pen.",
-        "Calculators and electronic gadgets are prohibited in the examination hall.",
-        "Practical exam dates for BCSL-013 are scheduled separately by RC Guwahati Study Centre 0400 following theory examinations."
-      ]
-    },
-    {
-      "id": "panel-practical-bcsl13",
-      "type": "practical",
-      "title": "BCSL-013 Practical & Counseling Command Hub",
-      "tag": "RC GUWAHATI · SC 0400",
-      "badge": "75% MANDATORY ATTENDANCE",
-      "source": "RC Guwahati Portal",
-      "detectedAt": "2026-12-01T15:29:02.254Z",
-      "verifiedUrl": "http://rcguwahati.ignou.ac.in/",
-      "description": "Laboratory counseling session schedule and compliance tracker for BCA Semester 1 at Study Centre 0400.",
-      "sessions": [
-        {
-          "sessionNo": 1,
-          "topic": "Linux / OS Basics & Shell Commands",
-          "hours": 3,
-          "key": "bcsl13_s1"
-        },
-        {
-          "sessionNo": 2,
-          "topic": "File Management, Permissions & Directory Tree",
-          "hours": 3,
-          "key": "bcsl13_s2"
-        },
-        {
-          "sessionNo": 3,
-          "topic": "Word Processing: Formatting, Tables & Styles",
-          "hours": 3,
-          "key": "bcsl13_s3"
-        },
-        {
-          "sessionNo": 4,
-          "topic": "Mail Merge & Advanced Document Layouts",
-          "hours": 3,
-          "key": "bcsl13_s4"
-        },
-        {
-          "sessionNo": 5,
-          "topic": "Spreadsheets: Formulas, Functions & Cell Referencing",
-          "hours": 3,
-          "key": "bcsl13_s5"
-        },
-        {
-          "sessionNo": 6,
-          "topic": "Data Analysis, Charts, Pivot Tables & Sorting",
-          "hours": 3,
-          "key": "bcsl13_s6"
-        },
-        {
-          "sessionNo": 7,
-          "topic": "Presentation Tools & Slide Master Design",
-          "hours": 3,
-          "key": "bcsl13_s7"
-        },
-        {
-          "sessionNo": 8,
-          "topic": "Internet Tools, Web Search & Email Client Setup",
-          "hours": 3,
-          "key": "bcsl13_s8"
-        },
-        {
-          "sessionNo": 9,
-          "topic": "Mock Practical Exam & Lab Journal Verification",
-          "hours": 3,
-          "key": "bcsl13_s9"
-        },
-        {
-          "sessionNo": 10,
-          "topic": "Final Lab Practical & External Viva Voce",
-          "hours": 3,
-          "key": "bcsl13_s10"
-        }
-      ],
-      "attendanceRequirement": 0.75,
-      "labManualUrl": "https://www.ignou.ac.in/schools/programme/BCA_NEW"
-    },
-    {
-      "id": "panel-exam-form-dec2026",
-      "type": "exam_form",
-      "title": "December 2026 TEE Exam Form & Fee Manager",
-      "tag": "FEE CALCULATOR",
-      "badge": "SUBMISSION TRACKER",
-      "source": "TEE Exam Portal",
-      "detectedAt": "2026-12-01T15:29:02.254Z",
-      "verifiedUrl": "https://exam.ignou.ac.in/",
-      "description": "Official exam registration checklist and fee breakdown for your 5 BCA Semester 1 courses.",
-      "theoryCoursesCount": 4,
-      "theoryFeePerCourse": 200,
-      "practicalCoursesCount": 1,
-      "practicalFeePerCourse": 300,
-      "totalFee": 1100,
-      "portalStatus": "Open for Submission",
-      "deadlineNoLateFee": "2026-10-31"
-    }
-  ]
+  "dynamicPanels": []
 }
