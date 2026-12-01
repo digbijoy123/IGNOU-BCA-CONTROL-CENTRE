@@ -651,19 +651,13 @@ let todoDone=JSON.parse(localStorage.getItem(TODO_KEY)||"{}");
 let monitorData=null;
 function dynamicMonitorTasks(){
   const items = [];
-  // Practical tracking remains optional and personal; no official schedule is inferred.
-  // Dynamic practical attendance compliance task
-  let attendedCount = 0;
-  for (let i = 1; i <= 10; i++) {
-    if (localStorage.getItem("ignou_session_bcsl13_s" + i) === "true") attendedCount++;
-  }
-  if (attendedCount < 8 && !todoDone.dyn_lab_attendance) {
+  if (!todoDone.dyn_practical_check) {
     items.push({
-      id: "dyn_lab_attendance",
+      id: "dyn_practical_check",
       priority: 1,
-      title: "Attend BCSL-013 Lab Sessions (" + attendedCount + "/8 for 75%)",
-      meta: "MANDATORY ATTENDANCE · SC 0400",
-      url: "#dynamic-panels"
+      title: "Check the official BCSL-013 practical and counselling schedule",
+      meta: "Schedule and attendance requirements must be confirmed with your Regional Centre",
+      url: "https://rcguwahati.ignou.ac.in/"
     });
   }
 
